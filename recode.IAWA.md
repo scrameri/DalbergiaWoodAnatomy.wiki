@@ -1,4 +1,4 @@
-'''
+```
 ## Usage
   # strings   CHR  vector of IAWA strings
   # names     CHR  vector of names (same length as <strings>)
@@ -11,4 +11,4 @@
   # value_variable NUM value assigned if character state is present and variable
   # var.qual  CHR  character vector denoting characters (must be in lookup[,lookup.idx[2]])
   # var.quant CHR  character vector denoting quantitative characters (must be in lookup[,lookup.idx[2]])
-'''
+```
