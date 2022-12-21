@@ -31,7 +31,7 @@ var.quant      CHR  character vector denoting quantitative characters (must be i
 a `list` with the following components:
 
 ```
-list       list with character table for each string
+list       list with data.frame for each IAWA string
 df         same as <list> but converted to data.frame
-args       list of arguments passed.
+args       list of arguments passed
 ```
