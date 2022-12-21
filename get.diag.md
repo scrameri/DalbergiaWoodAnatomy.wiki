@@ -29,15 +29,15 @@ max.thresholds if there are more than <max.thresholds> unique values in a quanti
 a `data.frame` with the following components:
 
 ```
-FACTOR grouping factor (e.g. species)
-NLEVELS number of grouping factor levels (e.g. number of species)
-LEVEL grouping level (equal to the length of GROUP)
-GROUP group (e.g. single species, or group of species) for which a VARIABLE is diagnostic
-VARIABLE diagnostic character (state)
-THR threshold (any number for quantitative characters, NA for qualitative character states)
-STATE whether the GROUP has frequently a high (≥) or low (<) value for a quantitative VARIABLE, or a VARIABLE is present or absent in a given GROUP
-FREQ frequency of character state VARIABLE in GROUP
-MISS percentage of missing data in VARIABLE
-TPR true positive rate (proportion of individuals of a given group showing a given character state)
-FPR false positive rate (proportion of individuals excluding a given group showing that character state)
+FACTOR      grouping factor (e.g. species)
+NLEVELS     number of grouping factor levels (e.g. number of species)
+LEVEL       grouping level (equal to the length of GROUP)
+GROUP       group (e.g. single species, or group of species) for which a VARIABLE is diagnostic
+VARIABLE    diagnostic character (state)
+THR         threshold (any number for quantitative characters, NA for qualitative character states)
+STATE       whether the GROUP has frequently a high (≥) or low (<) value for a quantitative VARIABLE, or a VARIABLE is present or absent in a given GROUP
+FREQ        frequency of character state VARIABLE in GROUP
+MISS        percentage of missing data in VARIABLE
+TPR         true positive rate (proportion of individuals of a given group showing a given character state)
+FPR         false positive rate (proportion of individuals excluding a given group showing that character state)
 ```
